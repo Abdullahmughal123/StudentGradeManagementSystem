@@ -1,0 +1,6 @@
+@StudentGradeManagementSystem_HostAddress = http://localhost:5038
+
+GET {{StudentGradeManagementSystem_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
